@@ -85,7 +85,7 @@ function Home() {
           </span>
           <input
             type="url"
-            placeholder="Paste your long URL here..."
+            placeholder="Paste your longest URL here..."
             value={Url}
             onChange={(e) => setUrl(e.target.value)}
             required
